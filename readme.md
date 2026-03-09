@@ -2,10 +2,11 @@
 tags:
   - readme
 date: 2026-03-09T10:58:00
-version: v0.0.0
-status: backlog
+version: v1.0.0
+status: complete
 priority: low
 updated: 2026-03-09T10:58:00
+title: Library Database System v1.0
 ---
 # Library Database System v1.0
 This is project is a refactored version of a school database project, focusing on efficient relational modeling.
